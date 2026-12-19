@@ -1,0 +1,1 @@
+test:src:/Users/barry/.m2/repository/clojure/java-time/clojure.java-time/1.1.0/clojure.java-time-1.1.0.jar:/Users/barry/.m2/repository/org/clojure/clojure/1.12.8/clojure-1.12.8.jar:/Users/barry/.m2/repository/org/clojure/core.specs.alpha/0.4.74/core.specs.alpha-0.4.74.jar:/Users/barry/.m2/repository/org/clojure/spec.alpha/0.5.238/spec.alpha-0.5.238.jar
